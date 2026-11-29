@@ -5,69 +5,69 @@
     <link>https://binderbrief.com</link>
     <description>Latest stories from BinderBrief</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 22 Nov 2026 14:55:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:58:50 GMT</lastBuildDate>
     <item>
-      <title>Slice puts its MGA inside brokers&#x27; ChatGPT and Claude assistants via MCP</title>
-      <link>https://fintech.global/2026/11/18/slice-pushes-insurance-into-brokers-ai-assistants/</link>
-      <guid isPermaLink="false">https://fintech.global/2026/11/18/slice-pushes-insurance-into-brokers-ai-assistants/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Slice Insurance Technologies, an AI-enabled MGA, has put its Model Context Protocol (MCP) server into live production, so selected agents, brokers and wholesalers can work with Slice directly from assistants such as ChatGPT and Claude instead of switching platforms. Slice Mind orchestrates tasks, the newly live RiskDNA supplies structured risk data, and Insurance Cloud Services carries out supported transactions while keeping policy records current. Access is limited to chosen partners, and every transaction still depends on underwriting rules, carrier authority and required sign-offs.</description>
+      <title>Applied Systems buys Tailwind to pull carrier documents straight into Epic</title>
+      <link>https://www1.appliedsystems.com/en-us/company/newsroom/press-releases/2026/applied-systems-acquires-tailwind/</link>
+      <guid isPermaLink="false">https://www1.appliedsystems.com/en-us/company/newsroom/press-releases/2026/applied-systems-acquires-tailwind/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Applied Systems has acquired Tailwind, an insurtech that uses AI to retrieve, normalize and report on carrier documents and data for new business and renewals at top-100 US brokerages; terms were not disclosed. Applied plans to fold Tailwind into its Epic Conductor AI platform so commission statements are retrieved automatically for reconciliation, non-downloaded policy documents and carrier communications are pre-populated into the agency management system, and carrier loss runs flow into renewal and new business submissions. Applied says the goal is to cut the time and cost of policy workflows between agencies, brokers and carriers.</description>
     </item>
     <item>
-      <title>Aurora lands IA Capital backing to take its QBE-proven algorithmic underwriting to more carriers</title>
-      <link>https://www.insurancebusinessmag.com/uk/news/breaking-news/aurora-secures-us-backing-to-scale-algorithmic-underwriting-beyond-qbe-597838.aspx</link>
-      <guid isPermaLink="false">https://www.insurancebusinessmag.com/uk/news/breaking-news/aurora-secures-us-backing-to-scale-algorithmic-underwriting-beyond-qbe-597838.aspx</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Aurora, the MGA behind QBE&#x27;s British Marine Yacht P&amp;I product, secured investment from New York-based IA Capital Group to offer its white-labelled algorithmic underwriting-as-a-service model to other insurers writing complex and specialty lines; terms were not disclosed. On the QBE product, brokers can move from quote to bind in under 10 minutes, down from days, with AI ingesting unstructured email submissions while each product applies the carrier&#x27;s own appetite, pricing and brand under delegated authority. Aurora says the funding will pay for re-platforming as AI-native and scaling across more products and insurers.</description>
+      <title>Cytora and GBG put KYC, KYB and sanctions screening inside commercial underwriting</title>
+      <link>https://www.gbg.com/en/news/cytora-and-gbg-partner-to-bring-identity-and-financial-crime-checks-into-commercial-underwriting/</link>
+      <guid isPermaLink="false">https://www.gbg.com/en/news/cytora-and-gbg-partner-to-bring-identity-and-financial-crime-checks-into-commercial-underwriting/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>London-based risk digitization platform Cytora has partnered with identity intelligence firm GBG, which joins Cytora&#x27;s Data Partner Ecosystem. As each commercial submission is digitized, Cytora queries GBG to verify the individuals behind the business (KYC), confirm the entity and its structure (KYB) and screen against sanctions, PEP and AML watchlists, attaching the evidence to the risk record. Clean risks can move to straight-through processing while flagged ones go to specialist review with the evidence already gathered, and every check is logged for audit. The partners are targeting financial lines, commercial package and specialty business; Cytora counts Zurich, Chubb and Markel as production users.</description>
     </item>
     <item>
-      <title>Montréal&#x27;s Eight by Zero raises $3M seed with Canada Life as strategic investor</title>
-      <link>https://www.eightbyzero.com/news/Seed_Round_Announcement</link>
-      <guid isPermaLink="false">https://www.eightbyzero.com/news/Seed_Round_Announcement</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Eight by Zero (8/0), a Montréal-based interoperability platform for insurance, closed a $3M USD seed round led by Diagram, with Canada Life participating as a strategic investor and Munich Re Life US working with it on employee data connectivity for group and disability clients. The platform replaces hand-built, point-to-point employer integrations with a single connectivity layer, so carriers get current employee data on leaves, injuries, hour changes and departures for each line they write. Already in use with multiple carriers across North America, 8/0 will use the funds for product development, new lines of coverage and implementation capacity.</description>
+      <title>Sixfold takes German MGA exxis live with AI underwriting across cyber, property and accident</title>
+      <link>https://fintech.global/2026/11/24/sixfold-brings-ai-underwriting-to-german-mga-exxis/</link>
+      <guid isPermaLink="false">https://fintech.global/2026/11/24/sixfold-brings-ai-underwriting-to-german-mga-exxis/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>exxis, the underwriting agency of German broker Ecclesia Group, has become the first MGA in Germany to run AI underwriting in live production with Sixfold, covering its cyber, property and accident business for several carriers. Underwriters now open cases that arrive pre-assembled with the relevant carrier&#x27;s appetite, sources, flagged gaps and a draft narrative, with each carrier&#x27;s guidelines kept separate for every line. Sixfold had to meet EU AI Act and DORA readiness, single-tenant European hosting, SOC 2 Type 2 and German-language requirements, and all three lines went live in under two months, with underwriters keeping the final decision.</description>
     </item>
     <item>
-      <title>Minnesota issues AI bulletin spelling out governance expectations for insurers</title>
-      <link>https://mn.gov/commerce-stat/insurance/industry/bulletins/2026/minnesota_ai_bulletin_november_2026.pdf</link>
-      <guid isPermaLink="false">https://mn.gov/commerce-stat/insurance/industry/bulletins/2026/minnesota_ai_bulletin_november_2026.pdf</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The Minnesota Department of Commerce issued Administrative Bulletin 2026-4, reminding all licensed insurers that decisions made or supported by AI systems must comply with insurance laws, including unfair trade practice and unfair discrimination rules. The department encourages insurers to maintain a written AI Systems (AIS) Program with controls scaled to the risk of adverse consumer outcomes, including testing for errors and bias and accounting for reliance on third-party data and models. It also sets out the kind of information and documentation the department may request when investigating or examining an insurer&#x27;s AI use.</description>
+      <title>FRISS links Guidewire ClaimCenter fraud referrals directly to SIU investigations</title>
+      <link>https://iireporter.com/friss-updates-guidewire-accelerator-to-connect-fraud-detection-investigation/</link>
+      <guid isPermaLink="false">https://iireporter.com/friss-updates-guidewire-accelerator-to-connect-fraud-detection-investigation/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>FRISS has redesigned its fraud detection and investigation accelerator for Guidewire ClaimCenter so a claims handler can open a case in FRISS Enterprise Investigations straight from a claim&#x27;s Special Investigation section, carrying the claim context across instead of re-keying it. Case status flows back into the claim file, and FRISS now uses AI to map insurer-specific ClaimCenter fields, so custom fields pass through without modifying the accelerator. Claim documents and images can be sent for analysis, handler and investigator feedback refines scoring, and detection and investigations can be switched on separately. It is available on Guidewire Marketplace for Guidewire Cloud Platform.</description>
     </item>
     <item>
-      <title>Alpine Specialty launches as an AI-assisted E&amp;S casualty MGA with $3M</title>
-      <link>https://pulse2.com/alpine-specialty-launches-with-3-million-to-build-ai-assisted-underwriting-platform/</link>
-      <guid isPermaLink="false">https://pulse2.com/alpine-specialty-launches-with-3-million-to-build-ai-assisted-underwriting-platform/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Raleigh-based Alpine Specialty launched as an MGA focused on small-account excess and surplus casualty, closing $3 million in initial financing led by Will Thorndike and naming James River veteran Allen Clyborne chief underwriting officer. Its proprietary Summit software uses agentic AI to collect and organize risk information, apply underwriting guidelines and prepare multiple coverage options, while human underwriters keep risk selection, pricing and binding decisions. Alpine will start with contractors&#x27; liability and plans to begin binding through appointed wholesale brokers in summer 2027.</description>
+      <title>Forge plugs ePayPolicy into Majesco to automate premium payment reconciliation</title>
+      <link>https://iireporter.com/forge-integrates-epaypolicy-with-majesco-core-system/</link>
+      <guid isPermaLink="false">https://iireporter.com/forge-integrates-epaypolicy-with-majesco-core-system/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Forge Insurance Company, a Washington, D.C.-based specialty commercial auto carrier writing in 34 states and D.C., says it is the first carrier to integrate ePayPolicy directly with its Majesco policy administration system. Payments now flow into Majesco with policy-level detail, automating posting, reconciliation and reporting and giving more detail on returned payments, misallocated premiums and chargebacks. Forge, which has grown from about $5 million to more than $40 million in premium, can now pass card fees to policyholders while keeping ACH free, and expects to save hundreds of thousands of dollars a year; Majesco helped develop and fund the integration.</description>
     </item>
     <item>
-      <title>Gradient AI launches Sentinel to flag high-cost group health conditions from lab data</title>
-      <link>https://www.gradientai.com/press-gradient-ai-launches-sentinel-group-health-solution/</link>
-      <guid isPermaLink="false">https://www.gradientai.com/press-gradient-ai-launches-sentinel-group-health-solution/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Gradient AI launched Sentinel, an add-on to its SAIL group health underwriting and stop-loss platform that mines lab results to surface potentially high-cost conditions before they appear on medical or pharmacy claims. Because it uses the same census data SAIL already relies on, underwriters get earlier lab-based signals layered onto existing claims insights without onboarding a new system. Gradient AI says the payoff is more accurate rate-setting and better Medical Loss Ratio performance for group health and stop-loss writers.</description>
+      <title>WECOYA and Wrisk embed digital motor quote-and-bind in German car dealerships</title>
+      <link>https://www.wrisk.co/blog/wecoya-mobility-and-wrisk-launch-digital-motor-insurance-solution-for-automotive-dealership-groups-in-germany</link>
+      <guid isPermaLink="false">https://www.wrisk.co/blog/wecoya-mobility-and-wrisk-launch-digital-motor-insurance-solution-for-automotive-dealership-groups-in-germany</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>WECOYA Mobility and technology partner and insurance intermediary Wrisk Europe have launched WECOYA Smart in Germany, a digital motor insurance product for automotive dealership groups and buyers of new and used cars. A streamlined quote-and-bind journey lets buyers arrange cover as part of the purchase, while WECOYA and Wrisk handle ongoing customer support so dealership staff avoid the admin. When a claim happens, customers are steered back to the selling dealership to keep the relationship going after the sale. The offering covers private customers and small businesses as well as specialized cover for commercial fleets.</description>
     </item>
     <item>
-      <title>Hodinkee and Zillion embed a new watch and jewelry insurance program in Hodinkee&#x27;s app</title>
-      <link>https://www.prnewswire.com/news-releases/hodinkee-teams-up-with-zillion-to-create-a-new-digital-first-protection-program-for-watch-and-jewelry-collectors-302942196.html</link>
-      <guid isPermaLink="false">https://www.prnewswire.com/news-releases/hodinkee-teams-up-with-zillion-to-create-a-new-digital-first-protection-program-for-watch-and-jewelry-collectors-302942196.html</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Hodinkee, whose insurance business covers more than $1 billion in insured assets, partnered with embedded insurance provider Zillion, whose product is backed by Tokio Marine and AXA XL, on a new watch and jewelry protection program that launched November 16. The program embeds Zillion&#x27;s coverage, exclusive savings and concierge claims in Hodinkee&#x27;s mobile app for Hodinkee Community members and existing policyholders. It is available across the US, with Washington State coverage anticipated in early 2027.</description>
+      <title>ABAX&#x27;s FAIR Insurance brings telematics-priced fleet cover to the Netherlands</title>
+      <link>https://www.abax.com/en-gb/newsroom/abax-group-expands-into-the-netherlands-with-data-driven-commercial-fleet-insurance-c4427529</link>
+      <guid isPermaLink="false">https://www.abax.com/en-gb/newsroom/abax-group-expands-into-the-netherlands-with-data-driven-commercial-fleet-insurance-c4427529</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Connected mobility company ABAX Group says its FAIR Insurance subsidiary will offer commercial fleet insurance in the Netherlands through a partnership with a Dutch MGA, introducing what it calls the first commercial vehicle insurance product in the Dutch market priced on actual driving behavior. Premiums use telematics data from ABAX hardware analyzed through MobyLinq&#x27;s iSquared platform rather than historical industry averages. The MGA will handle underwriting, policy administration and claims, with FAIR as exclusive intermediary selling first to ABAX telematics customers. Policies become available in Q1 2027, the model&#x27;s first expansion beyond Norway and Sweden.</description>
     </item>
     <item>
-      <title>AI Tool: Gemini Notebook: turn your sources into interactive sites</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Google&#x27;s Gemini Notebook can now turn the sources in a notebook into interactive sites: type &quot;make me a site&quot; in the notebook chat with a description, such as an interactive dashboard to explore data or a project tracker for tasks and deadlines, then open it in a new tab or share it. The feature is rolling out globally on the web for users 18+, including Google Workspace subscribers, and is coming soon to the mobile app. Practical use: load a client&#x27;s policy wordings, schedules and loss runs into a notebook and ask for a renewal tracker site that lists key dates, limits and open items to review with the client, then check it against the documents.</description>
+      <title>AI Tool: ChatGPT: GPT-6.2 arrives in the Chat tab</title>
+      <link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
+      <guid isPermaLink="false">https://help.openai.com/en/articles/6825453-chatgpt-release-notes</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>OpenAI is rolling out a version of GPT-6.2 tuned for the Chat tab to ChatGPT Plus, Pro, Business and Enterprise users (Enterprise availability depends on admin settings). OpenAI says it is better at complex requests with detailed instructions and at finding information online, and much better at questions about images you share: 71.7% on its image-understanding test versus 47.4% for GPT-6, and 78.1% instruction-following on especially challenging prompts versus 62.5%. Practical use: upload two or three competing quote summaries or screenshots of declarations pages and ask for a side-by-side table of limits, deductibles, sublimits and exclusions, then verify every figure against the source documents before advising a client.</description>
     </item>
     <item>
-      <title>AI Tool: Microsoft Copilot: Home brings Chat and Cowork together</title>
-      <link>https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/</link>
-      <guid isPermaLink="false">https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>At Microsoft Ignite 2026, Microsoft made Copilot Home generally available as one starting point where Chat and Cowork come together: ask a quick question in Chat or hand off a whole workflow to Cowork, with Auto routing choosing the right models and effort for each task, and OpenAI or Anthropic models selectable under organizational policy. Microsoft says Work IQ reasons over your emails, Teams meetings and chats, and documents to find what matters for the task at hand. Practical use: ask Copilot to gather everything on a commercial renewal from email threads, Teams meeting notes and Word memos into one summary of open underwriter questions before you call the client.</description>
+      <title>AI Tool: Claude Meetings: Claude joins your video calls, in beta</title>
+      <link>https://claude.com/resources/articles/claude-meetings</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-meetings</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Anthropic&#x27;s Claude Meetings, now rolling out in beta on Team and Enterprise plans, lets Claude join Google Meet calls as a visible participant, answer questions asked out loud or in chat, use your connected tools with permission, and build docs or whiteboards live while it writes the notes and action items. Afterwards the notes, transcript and anything it built sit on the meeting&#x27;s page in claude.ai; it saves transcripts, not audio, and other video platforms are coming. Practical use: add Claude to a claim review or renewal strategy call so it captures the action items and drafts a follow-up list of outstanding documents, after first confirming everyone on the call agrees to be transcribed.</description>
     </item>
   </channel>
 </rss>

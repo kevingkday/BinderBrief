@@ -5,69 +5,69 @@
     <link>https://binderbrief.com</link>
     <description>Latest stories from BinderBrief</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:58:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:52:31 GMT</lastBuildDate>
     <item>
-      <title>Applied Systems buys Tailwind to pull carrier documents straight into Epic</title>
-      <link>https://www1.appliedsystems.com/en-us/company/newsroom/press-releases/2026/applied-systems-acquires-tailwind/</link>
-      <guid isPermaLink="false">https://www1.appliedsystems.com/en-us/company/newsroom/press-releases/2026/applied-systems-acquires-tailwind/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Applied Systems has acquired Tailwind, an insurtech that uses AI to retrieve, normalize and report on carrier documents and data for new business and renewals at top-100 US brokerages; terms were not disclosed. Applied plans to fold Tailwind into its Epic Conductor AI platform so commission statements are retrieved automatically for reconciliation, non-downloaded policy documents and carrier communications are pre-populated into the agency management system, and carrier loss runs flow into renewal and new business submissions. Applied says the goal is to cut the time and cost of policy workflows between agencies, brokers and carriers.</description>
+      <title>Boost launches E&amp;S Specialty BOP with bindable quotes in as little as eight seconds</title>
+      <link>https://insurtechanalyst.com/2026/12/03/boost-insurance-launches-es-bop-with-quotes-in-seconds/</link>
+      <guid isPermaLink="false">https://insurtechanalyst.com/2026/12/03/boost-insurance-launches-es-bop-with-quotes-in-seconds/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Specialty MGA platform Boost Insurance has launched a countrywide Specialty Business Owners Policy for small businesses poorly served by standard BOPs, written on an E&amp;S basis with coverage, questions, eligibility and pricing tailored class by class (salons, boutique fitness, landscaping, cafés, main-street retail and more). Producers can drag an existing application or expiring policy into its AtlasIQ-powered Boost Atlas portal, which extracts the data and can return a bindable quote in seconds; the program is also available via API. GL limits run to $1M/$2M for businesses with up to $15M revenue and three locations.</description>
     </item>
     <item>
-      <title>Cytora and GBG put KYC, KYB and sanctions screening inside commercial underwriting</title>
-      <link>https://www.gbg.com/en/news/cytora-and-gbg-partner-to-bring-identity-and-financial-crime-checks-into-commercial-underwriting/</link>
-      <guid isPermaLink="false">https://www.gbg.com/en/news/cytora-and-gbg-partner-to-bring-identity-and-financial-crime-checks-into-commercial-underwriting/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>London-based risk digitization platform Cytora has partnered with identity intelligence firm GBG, which joins Cytora&#x27;s Data Partner Ecosystem. As each commercial submission is digitized, Cytora queries GBG to verify the individuals behind the business (KYC), confirm the entity and its structure (KYB) and screen against sanctions, PEP and AML watchlists, attaching the evidence to the risk record. Clean risks can move to straight-through processing while flagged ones go to specialist review with the evidence already gathered, and every check is logged for audit. The partners are targeting financial lines, commercial package and specialty business; Cytora counts Zurich, Chubb and Markel as production users.</description>
+      <title>Vertafore adds a Velocity Configuration Agent so MGAs can change programs in plain language</title>
+      <link>https://www.vertafore.com/resources/press-releases/vertafore-advances-its-digital-underwriter-vision-latest-velocity-ai-agent</link>
+      <guid isPermaLink="false">https://www.vertafore.com/resources/press-releases/vertafore-advances-its-digital-underwriter-vision-latest-velocity-ai-agent</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Vertafore has added a Velocity Configuration Agent to its Surefyre MGA platform that lets administrators describe program changes in plain language, such as a new state-specific rule or a referral threshold, and generates the configuration logic for review and testing before it is saved. Vertafore says internal testing showed 65% time savings on configuration tasks; the agent joins its Submission Processing and Change Request agents as part of its &quot;Digital Underwriter&quot; push, with 12 Velocity AI agents now in market.</description>
     </item>
     <item>
-      <title>Sixfold takes German MGA exxis live with AI underwriting across cyber, property and accident</title>
-      <link>https://fintech.global/2026/11/24/sixfold-brings-ai-underwriting-to-german-mga-exxis/</link>
-      <guid isPermaLink="false">https://fintech.global/2026/11/24/sixfold-brings-ai-underwriting-to-german-mga-exxis/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>exxis, the underwriting agency of German broker Ecclesia Group, has become the first MGA in Germany to run AI underwriting in live production with Sixfold, covering its cyber, property and accident business for several carriers. Underwriters now open cases that arrive pre-assembled with the relevant carrier&#x27;s appetite, sources, flagged gaps and a draft narrative, with each carrier&#x27;s guidelines kept separate for every line. Sixfold had to meet EU AI Act and DORA readiness, single-tenant European hosting, SOC 2 Type 2 and German-language requirements, and all three lines went live in under two months, with underwriters keeping the final decision.</description>
+      <title>Selective uses Elysian&#x27;s Ely Audit AI to review claim files beyond sample-based QA</title>
+      <link>https://iireporter.com/selective-expands-claims-quality-review-with-elysian-ai/</link>
+      <guid isPermaLink="false">https://iireporter.com/selective-expands-claims-quality-review-with-elysian-ai/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Selective Insurance has expanded its use of AI in claims quality assurance with Elysian&#x27;s Ely Audit platform, starting with closed auto bodily injury and general liability claim files. Instead of relying only on sampled files, the tool assesses claims against quality standards at scale and surfaces handling patterns and coaching or process opportunities, with claims professionals interpreting the findings. The companies say the engagement could expand to other AI claims applications.</description>
     </item>
     <item>
-      <title>FRISS links Guidewire ClaimCenter fraud referrals directly to SIU investigations</title>
-      <link>https://iireporter.com/friss-updates-guidewire-accelerator-to-connect-fraud-detection-investigation/</link>
-      <guid isPermaLink="false">https://iireporter.com/friss-updates-guidewire-accelerator-to-connect-fraud-detection-investigation/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>FRISS has redesigned its fraud detection and investigation accelerator for Guidewire ClaimCenter so a claims handler can open a case in FRISS Enterprise Investigations straight from a claim&#x27;s Special Investigation section, carrying the claim context across instead of re-keying it. Case status flows back into the claim file, and FRISS now uses AI to map insurer-specific ClaimCenter fields, so custom fields pass through without modifying the accelerator. Claim documents and images can be sent for analysis, handler and investigator feedback refines scoring, and detection and investigations can be switched on separately. It is available on Guidewire Marketplace for Guidewire Cloud Platform.</description>
+      <title>Veridox raises $6.5M seed to catch AI-faked images and documents in insurance claims</title>
+      <link>https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/</link>
+      <guid isPermaLink="false">https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>UK-based Veridox has raised a $6.5 million seed round led by NPIF II – PXN Equity Finance, managed by PXN Ventures, with Outward VC, Seed X Liechtenstein and Haatch, bringing total funding to $7.8 million. Its platform automatically screens incoming claim documents and images for signs of fraud, including AI-generated evidence, before they reach investigators; customers include Canada&#x27;s Wawanesa Mutual and law firms Kennedys and DAC Beachcroft. The money will fund a collaborative investigation workspace and expansion in the UK, Canada, Ireland, the Netherlands and Germany.</description>
     </item>
     <item>
-      <title>Forge plugs ePayPolicy into Majesco to automate premium payment reconciliation</title>
-      <link>https://iireporter.com/forge-integrates-epaypolicy-with-majesco-core-system/</link>
-      <guid isPermaLink="false">https://iireporter.com/forge-integrates-epaypolicy-with-majesco-core-system/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Forge Insurance Company, a Washington, D.C.-based specialty commercial auto carrier writing in 34 states and D.C., says it is the first carrier to integrate ePayPolicy directly with its Majesco policy administration system. Payments now flow into Majesco with policy-level detail, automating posting, reconciliation and reporting and giving more detail on returned payments, misallocated premiums and chargebacks. Forge, which has grown from about $5 million to more than $40 million in premium, can now pass card fees to policyholders while keeping ACH free, and expects to save hundreds of thousands of dollars a year; Majesco helped develop and fund the integration.</description>
+      <title>Cytora adds Aistech Space satellite thermal imaging to its underwriting data library</title>
+      <link>https://fintech.global/2026/12/02/cytora-adds-aistech-space-satellite-thermal-data/</link>
+      <guid isPermaLink="false">https://fintech.global/2026/12/02/cytora-adds-aistech-space-satellite-thermal-data/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cytora has partnered with Aistech Space to add satellite thermal imaging data to the Cytora Data Library, so commercial and specialty insurers can bring independent Earth-observation monitoring into submissions for commercial property, energy and marine risks. Aistech&#x27;s Hydra constellation detects heat signatures that optical and radar satellites miss, around the clock and in all weather, and has tracked wildfires, a landfill fire and oil spills and vessel movements at sea.</description>
     </item>
     <item>
-      <title>WECOYA and Wrisk embed digital motor quote-and-bind in German car dealerships</title>
-      <link>https://www.wrisk.co/blog/wecoya-mobility-and-wrisk-launch-digital-motor-insurance-solution-for-automotive-dealership-groups-in-germany</link>
-      <guid isPermaLink="false">https://www.wrisk.co/blog/wecoya-mobility-and-wrisk-launch-digital-motor-insurance-solution-for-automotive-dealership-groups-in-germany</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <description>WECOYA Mobility and technology partner and insurance intermediary Wrisk Europe have launched WECOYA Smart in Germany, a digital motor insurance product for automotive dealership groups and buyers of new and used cars. A streamlined quote-and-bind journey lets buyers arrange cover as part of the purchase, while WECOYA and Wrisk handle ongoing customer support so dealership staff avoid the admin. When a claim happens, customers are steered back to the selling dealership to keep the relationship going after the sale. The offering covers private customers and small businesses as well as specialized cover for commercial fleets.</description>
+      <title>Slice extends AI-first E&amp;S platform to lessors risk and retail property accounts</title>
+      <link>https://iireporter.com/slice-adds-commercial-property-products-to-ai-first-mga-platform/</link>
+      <guid isPermaLink="false">https://iireporter.com/slice-adds-commercial-property-products-to-ai-first-mga-platform/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Slice Insurance Technologies has launched Lessors Risk and Retail Businesses products on an E&amp;S basis, offering standalone commercial general liability plus liability-and-property packages for eligible accounts in select states, with capacity from Philadelphia Insurance Companies. Brokers can quote, bind and issue eligible policies online or submit by email, where Slice&#x27;s AI orchestration layer requests missing information and eligible risks can reach a quote without manual underwriting review.</description>
     </item>
     <item>
-      <title>ABAX&#x27;s FAIR Insurance brings telematics-priced fleet cover to the Netherlands</title>
-      <link>https://www.abax.com/en-gb/newsroom/abax-group-expands-into-the-netherlands-with-data-driven-commercial-fleet-insurance-c4427529</link>
-      <guid isPermaLink="false">https://www.abax.com/en-gb/newsroom/abax-group-expands-into-the-netherlands-with-data-driven-commercial-fleet-insurance-c4427529</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Connected mobility company ABAX Group says its FAIR Insurance subsidiary will offer commercial fleet insurance in the Netherlands through a partnership with a Dutch MGA, introducing what it calls the first commercial vehicle insurance product in the Dutch market priced on actual driving behavior. Premiums use telematics data from ABAX hardware analyzed through MobyLinq&#x27;s iSquared platform rather than historical industry averages. The MGA will handle underwriting, policy administration and claims, with FAIR as exclusive intermediary selling first to ABAX telematics customers. Policies become available in Q1 2027, the model&#x27;s first expansion beyond Norway and Sweden.</description>
+      <title>OpenAI names insurance-operations AI platform Strada a Select Partner</title>
+      <link>https://www.citybiz.co/article/940268/openai-expands-insurance-industry-presence-with-strada-partnership/</link>
+      <guid isPermaLink="false">https://www.citybiz.co/article/940268/openai-expands-insurance-industry-presence-with-strada-partnership/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>OpenAI has named Strada, an agentic AI platform for carriers, MGAs and TPAs, a Select Partner in the OpenAI Partner Network. Strada uses OpenAI models to power agents that handle claims, policy servicing, customer communications and administrative work, and says it tests each new model against insurance-specific standards, including following carrier procedures, applying coverage and regulatory requirements and keeping accurate records, before deploying it.</description>
     </item>
     <item>
-      <title>AI Tool: ChatGPT: GPT-6.2 arrives in the Chat tab</title>
-      <link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
-      <guid isPermaLink="false">https://help.openai.com/en/articles/6825453-chatgpt-release-notes</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI is rolling out a version of GPT-6.2 tuned for the Chat tab to ChatGPT Plus, Pro, Business and Enterprise users (Enterprise availability depends on admin settings). OpenAI says it is better at complex requests with detailed instructions and at finding information online, and much better at questions about images you share: 71.7% on its image-understanding test versus 47.4% for GPT-6, and 78.1% instruction-following on especially challenging prompts versus 62.5%. Practical use: upload two or three competing quote summaries or screenshots of declarations pages and ask for a side-by-side table of limits, deductibles, sublimits and exclusions, then verify every figure against the source documents before advising a client.</description>
+      <title>AI Tool: Gemini Tasks: free background agents roll out in 190 countries</title>
+      <link>https://9to5google.com/2026/12/02/gemini-tasks-free-world/</link>
+      <guid isPermaLink="false">https://9to5google.com/2026/12/02/gemini-tasks-free-world/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Google is making Gemini Tasks free across 190 countries and territories (not yet Europe): a &quot;Task&quot; option next to &quot;Chat&quot; lets you hand Gemini multi-step work that runs in the background, drawing on your chats, Connected Apps and logged-in websites, with notifications as updates arrive and up to 15 Tasks running at once. It can pull research with cited sources and package the results as PDFs, documents, spreadsheets or presentations. Practical use: set a Task to research a prospect&#x27;s industry, recent news and common loss exposures and return a cited brief you can verify before a renewal or new-business meeting.</description>
     </item>
     <item>
-      <title>AI Tool: Claude Meetings: Claude joins your video calls, in beta</title>
-      <link>https://claude.com/resources/articles/claude-meetings</link>
-      <guid isPermaLink="false">https://claude.com/resources/articles/claude-meetings</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Anthropic&#x27;s Claude Meetings, now rolling out in beta on Team and Enterprise plans, lets Claude join Google Meet calls as a visible participant, answer questions asked out loud or in chat, use your connected tools with permission, and build docs or whiteboards live while it writes the notes and action items. Afterwards the notes, transcript and anything it built sit on the meeting&#x27;s page in claude.ai; it saves transcripts, not audio, and other video platforms are coming. Practical use: add Claude to a claim review or renewal strategy call so it captures the action items and drafts a follow-up list of outstanding documents, after first confirming everyone on the call agrees to be transcribed.</description>
+      <title>AI Tool: Claude Projects: one conversation runs related work as parallel threads, in beta</title>
+      <link>https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Anthropic&#x27;s redesigned Projects are now in beta on Claude Team and Enterprise plans: each project has a main coordinator chat where you describe the work, and Claude sorts each ask into its own thread and runs them in parallel, carrying the project&#x27;s instructions and decisions forward; cloud threads keep working after you close your laptop. Owners must turn projects on (eligible Team organizations start turning on by default December 9). Practical use: open one project for a complex renewal and ask Claude to summarize the expiring wording, list missing underwriting information and draft the submission cover note in separate threads, then check every output against the source documents.</description>
     </item>
   </channel>
 </rss>

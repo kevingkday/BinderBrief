@@ -12,32 +12,36 @@ export default {
     }
 };
 
+const JSON_HEADERS = {
+    "Content-Type": "application/json",
+    "Access-Control-Allow-Origin": "*"
+};
+
 async function handleSubscribe(request, env) {
     try {
-        const { email } = await request.json();
+        const body = await request.json();
+        const email = body && body.email;
+        const newsletter = resolveNewsletter(body, request);
 
         if (!email) {
-            return new Response(JSON.stringify({ error: "Email is required" }), {
-                status: 400,
-                headers: { 
-                    "Content-Type": "application/json",
-                    "Access-Control-Allow-Origin": "*"
-                }
-            });
+            return jsonResponse({ error: "Email is required" }, 400);
+        }
+
+        // Captives is a separate list. Never fall back to the insurtech Buttondown key.
+        if (newsletter === "captives") {
+            return await handleCaptivesSubscribe(email, env);
+        }
+
+        if (newsletter !== "insurtech") {
+            return jsonResponse({ error: "Unknown newsletter" }, 400);
         }
 
         const API_KEY = env.BUTTONDOWN_API_KEY;
 
         if (!API_KEY) {
-            return new Response(JSON.stringify({ 
-                error: "Server configuration missing: Please set BUTTONDOWN_API_KEY in your Cloudflare dashboard." 
-            }), {
-                status: 500,
-                headers: { 
-                    "Content-Type": "application/json",
-                    "Access-Control-Allow-Origin": "*"
-                }
-            });
+            return jsonResponse({
+                error: "Server configuration missing: Please set BUTTONDOWN_API_KEY in your Cloudflare dashboard."
+            }, 500);
         }
 
         // Call the Buttondown API
@@ -59,32 +63,85 @@ async function handleSubscribe(request, env) {
         const data = await buttondownResponse.json();
 
         if (buttondownResponse.ok) {
-            return new Response(JSON.stringify({ success: true }), {
-                status: 200,
-                headers: { 
-                    "Content-Type": "application/json",
-                    "Access-Control-Allow-Origin": "*"
-                }
-            });
+            return jsonResponse({ success: true }, 200);
         } else {
             const errorMsg = formatError(data);
-            return new Response(JSON.stringify({ error: errorMsg }), {
-                status: buttondownResponse.status,
-                headers: { 
-                    "Content-Type": "application/json",
-                    "Access-Control-Allow-Origin": "*"
-                }
-            });
+            return jsonResponse({ error: errorMsg }, buttondownResponse.status);
         }
     } catch (err) {
-        return new Response(JSON.stringify({ error: "Internal Server Error: " + err.message }), {
-            status: 500,
-            headers: { 
-                "Content-Type": "application/json",
-                "Access-Control-Allow-Origin": "*"
-            }
-        });
+        return jsonResponse({ error: "Internal Server Error: " + err.message }, 500);
     }
+}
+
+function resolveNewsletter(body, request) {
+    const requested = String((body && (body.newsletter || body.topic)) || "")
+        .trim()
+        .toLowerCase();
+
+    if (requested) {
+        return requested;
+    }
+
+    // Extra guard: a captives-page signup without a newsletter param must not
+    // land on the insurtech list.
+    const referer = request.headers.get("Referer") || "";
+    try {
+        const path = new URL(referer).pathname;
+        if (path === "/captives" || path.startsWith("/captives/")) {
+            return "captives";
+        }
+    } catch (err) {
+        // Ignore malformed Referer values and keep the default insurtech path.
+    }
+
+    return "insurtech";
+}
+
+async function handleCaptivesSubscribe(email, env) {
+    const API_KEY = env.BUTTONDOWN_CAPTIVES_API_KEY;
+
+    // The Captives Buttondown newsletter is not configured yet. Do not subscribe
+    // the address anywhere until that dedicated key is present.
+    if (!API_KEY) {
+        return jsonResponse({
+            success: false,
+            openingSoon: true,
+            newsletter: "captives",
+            message: "Captives subscriptions opening soon"
+        }, 200);
+    }
+
+    const buttondownResponse = await fetch(`https://api.buttondown.email/v1/subscribers`, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Token ${API_KEY}`
+        },
+        body: JSON.stringify({
+            email_address: email,
+            metadata: {
+                source: "binderbrief_captives_website",
+                newsletter: "captives"
+            },
+            tags: ["website", "captives"]
+        })
+    });
+
+    const data = await buttondownResponse.json();
+
+    if (buttondownResponse.ok) {
+        return jsonResponse({ success: true, newsletter: "captives" }, 200);
+    }
+
+    const errorMsg = formatError(data);
+    return jsonResponse({ error: errorMsg }, buttondownResponse.status);
+}
+
+function jsonResponse(payload, status) {
+    return new Response(JSON.stringify(payload), {
+        status,
+        headers: JSON_HEADERS
+    });
 }
 
 function formatError(data) {

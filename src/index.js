@@ -32,6 +32,11 @@ async function handleSubscribe(request, env) {
             return await handleCaptivesSubscribe(email, env);
         }
 
+        // Each specialty newsletter is isolated. Never fall back to insurtech or to each other.
+        if (SPECIALTY_NEWSLETTERS[newsletter]) {
+            return await handleSpecialtySubscribe(email, env, newsletter);
+        }
+
         if (newsletter !== "insurtech") {
             return jsonResponse({ error: "Unknown newsletter" }, 400);
         }
@@ -82,19 +87,53 @@ function resolveNewsletter(body, request) {
         return requested;
     }
 
-    // Extra guard: a captives-page signup without a newsletter param must not
-    // land on the insurtech list.
+    // Extra guard: a specialty-page signup without a newsletter param must not
+    // land on the insurtech list or on another specialty list.
     const referer = request.headers.get("Referer") || "";
     try {
         const path = new URL(referer).pathname;
-        if (path === "/captives" || path.startsWith("/captives/")) {
-            return "captives";
+        const specialty = specialtyFromPath(path);
+        if (specialty) {
+            return specialty;
         }
     } catch (err) {
         // Ignore malformed Referer values and keep the default insurtech path.
     }
 
     return "insurtech";
+}
+
+const SPECIALTY_NEWSLETTERS = {
+    "directors-officers": {
+        envKey: "BUTTONDOWN_DIRECTORS_OFFICERS_API_KEY",
+        openingSoon: "Directors & Officers subscriptions opening soon",
+        source: "binderbrief_directors_officers_website",
+        tag: "directors-officers"
+    },
+    "errors-omissions": {
+        envKey: "BUTTONDOWN_ERRORS_OMISSIONS_API_KEY",
+        openingSoon: "Errors & Omissions subscriptions opening soon",
+        source: "binderbrief_errors_omissions_website",
+        tag: "errors-omissions"
+    },
+    "cyber-risk": {
+        envKey: "BUTTONDOWN_CYBER_RISK_API_KEY",
+        openingSoon: "Cyber Risk subscriptions opening soon",
+        source: "binderbrief_cyber_risk_website",
+        tag: "cyber-risk"
+    }
+};
+
+function specialtyFromPath(path) {
+    if (path === "/captives" || path.startsWith("/captives/")) {
+        return "captives";
+    }
+    for (const slug of Object.keys(SPECIALTY_NEWSLETTERS)) {
+        if (path === `/${slug}` || path.startsWith(`/${slug}/`)) {
+            return slug;
+        }
+    }
+    return null;
 }
 
 async function handleCaptivesSubscribe(email, env) {
@@ -131,6 +170,47 @@ async function handleCaptivesSubscribe(email, env) {
 
     if (buttondownResponse.ok) {
         return jsonResponse({ success: true, newsletter: "captives" }, 200);
+    }
+
+    const errorMsg = formatError(data);
+    return jsonResponse({ error: errorMsg }, buttondownResponse.status);
+}
+
+async function handleSpecialtySubscribe(email, env, newsletter) {
+    const config = SPECIALTY_NEWSLETTERS[newsletter];
+    const API_KEY = env[config.envKey];
+
+    // The specialty Buttondown newsletter is not configured yet. Do not subscribe
+    // the address anywhere until that dedicated key is present.
+    if (!API_KEY) {
+        return jsonResponse({
+            success: false,
+            openingSoon: true,
+            newsletter,
+            message: config.openingSoon
+        }, 200);
+    }
+
+    const buttondownResponse = await fetch(`https://api.buttondown.email/v1/subscribers`, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Token ${API_KEY}`
+        },
+        body: JSON.stringify({
+            email_address: email,
+            metadata: {
+                source: config.source,
+                newsletter
+            },
+            tags: ["website", config.tag]
+        })
+    });
+
+    const data = await buttondownResponse.json();
+
+    if (buttondownResponse.ok) {
+        return jsonResponse({ success: true, newsletter }, 200);
     }
 
     const errorMsg = formatError(data);

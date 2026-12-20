@@ -5,76 +5,76 @@
     <link>https://binderbrief.com</link>
     <description>Latest stories from BinderBrief</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 14:51:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:10:00 GMT</lastBuildDate>
     <item>
-      <title>belairdirect becomes the first Canadian auto insurer to offer quoting inside ChatGPT</title>
-      <link>https://www.newswire.ca/news-releases/belairdirect-becomes-first-canadian-auto-insurer-to-offer-auto-insurance-quoting-in-chatgpt-827986745.html</link>
-      <guid isPermaLink="false">https://www.newswire.ca/news-releases/belairdirect-becomes-first-canadian-auto-insurer-to-offer-auto-insurance-quoting-in-chatgpt-827986745.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description>belairdirect has launched a plugin in ChatGPT that lets eligible Ontario drivers start and complete an auto insurance quote conversationally, answering questions one at a time and then reviewing and confirming their information before the quote is returned. The launch covers drivers insuring one vehicle with one driver, and the company says the experience was built with security guardrails around how customer information is handled. Senior VP Isabelle Girard said that when people already use AI to explore their options, getting a quote is a natural next step.</description>
+      <title>Cyber insurtech Converge raises $25M Series B to scale AI-backed underwriting</title>
+      <link>https://www.insurancejournal.com/news/east/2026/12/15/895906.htm</link>
+      <guid isPermaLink="false">https://www.insurancejournal.com/news/east/2026/12/15/895906.htm</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>New York-based cyber MGA and risk specialist Converge has closed a $25 million Series B round with participation from QBE Ventures and Forgepoint Capital. Founded in 2021 and working with more than 2,600 wholesale brokers and partners, Converge reported 91% gross-written premium growth over the past year alongside a 48% headcount increase. CEO Tom Kang said the new capital will fund self-service broker tools, automated compliance workflows and broader US expansion while keeping human underwriters overseeing its AI-assisted risk selection.</description>
     </item>
     <item>
-      <title>Ryan Financial Lines adds affirmative AI endorsements to its cyber product</title>
-      <link>https://ryanspecialty.com/news/ryan-financial-lines-introduces-affirmative-ai-coverage-endorsements-for-cyber-liability/</link>
-      <guid isPermaLink="false">https://ryanspecialty.com/news/ryan-financial-lines-introduces-affirmative-ai-coverage-endorsements-for-cyber-liability/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Ryan Financial Lines, the international management and professional liability MGU within Ryan Specialty, has introduced three affirmative AI endorsements for its cyber insurance product. LLMjacking covers defined excess usage charges, such as token or API consumption, from unauthorised access to an insured&#x27;s AI environment; AI Regulatory covers investigation and defence costs plus insurable fines from AI regulation probes; and Model Restoration and Correction covers rollback, data restoration and retraining after a malicious model compromise. They are offered selectively, with a supplemental application, sublimits and exclusions.</description>
+      <title>Montreal insurtech PolicyBook raises $3.5M seed round to connect distributors and carriers</title>
+      <link>https://www.newswire.ca/news-releases/policybook-announces-3-5m-seed-round-872675827.html</link>
+      <guid isPermaLink="false">https://www.newswire.ca/news-releases/policybook-announces-3-5m-seed-round-872675827.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Montreal-based PolicyBook has raised a $3.5 million seed round led by Diagram, with participation from IGM Financial and Nicola Wealth, to build a SaaS connectivity layer between insurance distributors, wealth advisors and carriers. The company was co-founded by CEO Leen Meyer—who previously co-founded EasyInsure and served as Chief Sales Officer and Principal Broker at HUB HCC—and CTO Pierre-Luc Paquin, formerly Principal Technical Lead at Equisoft. Diagram General Partner Gaurav Kapoor said the platform aims to modernize the infrastructure linking wealth advisors and insurance providers.</description>
     </item>
     <item>
-      <title>Waniwani proposes an open Agentic Insurance Protocol for AI agents that shop for cover, with Aviva among 15 launch partners</title>
-      <link>https://www.insurtechinsights.com/news/waniwani-launches-open-protocol-for-ai-agents-selling-insurance/7708/</link>
-      <guid isPermaLink="false">https://www.insurtechinsights.com/news/waniwani-launches-open-protocol-for-ai-agents-selling-insurance/7708/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Waniwani has introduced the Agentic Insurance Protocol (AIP), an open-source draft framework for how AI agents can help consumers and businesses browse and buy insurance while insurers and regulators keep control. It combines a licensing registry that checks a seller is licensed in the buyer&#x27;s market before any quote, standardised tools built on the Model Context Protocol, a skill that walks agents through checks in order, and an evaluation framework. Draft 0.1 is open for testing in the US, UK and France, with partners including Aviva, ERGO NEXT Insurance, EverQuote, Jerry and Stripe.</description>
+      <title>Five Sigma launches Clive Blueprint for conversational AI configuration of claims operations</title>
+      <link>https://fivesigma.ai/press/five-sigma-launches-clive-blueprint-enabling-conversational-ai-configuration-of-claims-operations/</link>
+      <guid isPermaLink="false">https://fivesigma.ai/press/five-sigma-launches-clive-blueprint-enabling-conversational-ai-configuration-of-claims-operations/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AI claims platform Five Sigma has launched Clive Blueprint, a workspace that lets claims operations teams query their system setup and propose workflow or business-rule changes in plain language rather than waiting on IT or implementation partners. Every proposed change is presented for human review and approval before going live, connecting configuration to Five Sigma&#x27;s Clive Cockpit execution workspace and Clive Observatory analytics layer. CEO Oded Barak and CPO Gil Nechushtai said Clive can be deployed alongside existing claims systems or as a standalone AI-native platform.</description>
     </item>
     <item>
-      <title>Lemonade&#x27;s former generative AI lead launches Claim-Bench to test AI claims agents</title>
-      <link>https://www.prnewswire.com/news-releases/as-ai-takes-on-insurance-claims-lemonades-former-generative-ai-lead-launches-claim-bench-to-address-accountability-risks-302962027.html</link>
-      <guid isPermaLink="false">https://www.prnewswire.com/news-releases/as-ai-takes-on-insurance-claims-lemonades-former-generative-ai-lead-launches-claim-bench-to-address-accountability-risks-302962027.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Lee Twito, who led generative AI at Lemonade, has launched Claim-Bench, a free benchmark that measures whether AI agents can handle difficult insurance claims accurately and within the law. Built with claims leaders, AI labs and researchers, it starts with US workers&#x27; compensation and scores whether an agent asks the right questions, applies the correct state rule, meets statutory deadlines, sets reserves and recognises when a person must approve a decision, running each scenario repeatedly to test consistency. It is available to insurers, MGAs, claims administrators and regulators.</description>
+      <title>V7 partners with Swiss Re Risk Data Solutions to embed CatNet hazard data into V7 Go</title>
+      <link>https://www.v7labs.com/news/v7-swiss-re-catnet-partnership</link>
+      <guid isPermaLink="false">https://www.v7labs.com/news/v7-swiss-re-catnet-partnership</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>London-based AI agent platform V7 has partnered with Swiss Re Risk Data Solutions to integrate the CatNet API directly into V7 Go&#x27;s property submission workflow. Incoming broker emails, slips, loss runs and large schedules of values are extracted, geocoded and scored automatically against Swiss Re&#x27;s flood, windstorm, earthquake and wildfire hazard data before an underwriter opens the file. Formalised after a 12-week proof of concept at a Lloyd&#x27;s specialty group, the partnership sets up joint go-to-market work across carriers, syndicates and MGAs in 2027.</description>
     </item>
     <item>
-      <title>Ohio Mutual goes live with Kyber to centralize claims correspondence</title>
-      <link>https://coverager.com/ohio-mutual-goes-live-with-kyber-to-bring-greater-consistency-and-visibility-to-claims-communications/</link>
-      <guid isPermaLink="false">https://coverager.com/ohio-mutual-goes-live-with-kyber-to-bring-greater-consistency-and-visibility-to-claims-communications/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Ohio Mutual Insurance Group, a regional P&amp;C insurer based in Bucyrus, Ohio, has begun using Kyber&#x27;s AI-native claims correspondence platform after a multi-year search. Letter drafting and review now sit in one workflow, with shared templates that maintain approved language, branding and state-specific requirements, replacing a legacy system, individual Word documents and email exchanges. Kyber, a Y Combinator-backed company in New York, says carriers using it cut drafting time by 65%.</description>
+      <title>Lockton adds flood-forecasting insurtech Previsico to its Asset Connect ecosystem</title>
+      <link>https://www.reinsurancene.ws/lockton-expands-asset-connect-ecosystem-with-flood-insurtech-previsico/</link>
+      <guid isPermaLink="false">https://www.reinsurancene.ws/lockton-expands-asset-connect-ecosystem-with-flood-insurtech-previsico/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Independent broker Lockton has brought real-time flood forecasting specialist Previsico into its Asset Connect Ecosystem, marking the platform&#x27;s first dedicated flood risk technology partner. Previsico combines live hydrodynamic modelling that pinpoints property-level surface water flood risk up to 48 hours ahead with on-site IoT water depth and flow sensors. Lockton said pairing predictive alerts with on-site mitigation data helps commercial property clients prevent losses and gives underwriters stronger, evidence-based risk presentations.</description>
     </item>
     <item>
-      <title>Resilience moves large-account cyber and tech E&amp;O onto a new Lloyd&#x27;s-led capacity panel</title>
-      <link>https://www.prnewswire.com/news-releases/resilience-expands-lloyds-partnership-with-a-rated-syndicate-capacity-for-complex-cyber-risk-302962679.html</link>
-      <guid isPermaLink="false">https://www.prnewswire.com/news-releases/resilience-expands-lloyds-partnership-with-a-rated-syndicate-capacity-for-complex-cyber-risk-302962679.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Cyber risk specialist Resilience has established a new Lloyd&#x27;s-led capacity panel, effective December 1, supporting its large-account cyber, technology E&amp;O and international business with syndicates rated A+ by AM Best. The panel consolidates several programs and moves business previously placed elsewhere onto Lloyd&#x27;s paper, while brokers and clients keep the same Resilience underwriting and claims teams. The company pairs its coverage with its Edge risk quantification tools and a Risk Operations Center that monitors clients&#x27; exposures.</description>
+      <title>Acclaim raises $7.4M seed round to unify cross-border insurance payments</title>
+      <link>https://thefintechtimes.com/insurance/acclaim-raises-74m-seed-modernise-insurance-payment-infrastructure</link>
+      <guid isPermaLink="false">https://thefintechtimes.com/insurance/acclaim-raises-74m-seed-modernise-insurance-payment-infrastructure</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Austin-based insurtech Acclaim has closed a $7.4 million seed round led by 645 Ventures, with Anthemis, Active Capital and Veridical Ventures participating, to consolidate claims payouts, premium collections, agent commissions and reconciliation on one platform. Co-founded by Jared King and Matt Teumer, the company already supports 21 programmes for Tier 1 carriers across North America and Europe and has delivered payouts across 113 countries in 57 currencies. Named customer BMI Companies uses Acclaim to replace SWIFT-based claims payments in more than 35 countries.</description>
     </item>
     <item>
-      <title>Zurich Insurance Switzerland launches Cyber SME on Guidewire Cloud as the first line in its P&amp;C overhaul</title>
-      <link>https://www.prnewswire.com/news-releases/zurich-insurance-switzerland-advances-digital-pc-transformation-with-guidewire-cloud-302962398.html</link>
-      <guid isPermaLink="false">https://www.prnewswire.com/news-releases/zurich-insurance-switzerland-advances-digital-pc-transformation-with-guidewire-cloud-302962398.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Zurich Insurance Switzerland has gone live with Cyber SME on Guidewire Cloud, the first business line delivered in its P&amp;C transformation program. The new digital policy platform supports an end-to-end quote-to-bind journey for customers, agents, brokers and underwriters, cutting manual steps and system switches, and is meant as a reusable blueprint for further product lines. Zurich already used Guidewire for claims; Deloitte delivered the implementation.</description>
+      <title>California MGA Baseline Risk Partners goes live with Pibit for workers&#x27; comp submission intake</title>
+      <link>https://pibit.ai/announcements/baseline-risk-partners-live-pibit-workers-comp</link>
+      <guid isPermaLink="false">https://pibit.ai/announcements/baseline-risk-partners-live-pibit-workers-comp</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>San Diego specialty MGA Baseline Risk Partners has gone live with Bay Area AI vendor Pibit to automate document extraction and pre-underwriting summaries for incoming workers&#x27; compensation submissions. Pibit pulls loss runs, ACORD applications, experience modification worksheets and supplemental forms, pairs them with public business research, and validates each field before handing a single summary to Baseline&#x27;s underwriters. VP of Operations Katie Cudlip and VP of Analytics and Actuarial Josh Gloyd cited faster turnaround times and higher accuracy while keeping all appetite and pricing decisions with human underwriters.</description>
     </item>
     <item>
-      <title>InsurTech NY closes $10M Fund II to back seed-stage insurtechs</title>
-      <link>https://www.carriermanagement.com/news/2026/12/10/294690.htm</link>
-      <guid isPermaLink="false">https://www.carriermanagement.com/news/2026/12/10/294690.htm</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>InsurTech NY co-founders David Gritz and Tony Lew have closed InsurTech Fund II, a $10 million seed-stage fund that has backed 14 companies to date. It invests in early-stage insurance distributors, technology enablers and adjacent businesses in North America, Western Europe and Israel, using what carriers tell InsurTech NY through its scouting, competition and MGA Lab programs to pick themes and startups, then introducing founders to carriers, brokers and investors.</description>
+      <title>MyChoice Financial rolls out Reach, an omnichannel AI quoting agent that hands off to Canadian brokers</title>
+      <link>https://canadianunderwriter.ca/your-business/tech/new-ai-agent-keeps-brokers-in-the-insurance-sales-process/</link>
+      <guid isPermaLink="false">https://canadianunderwriter.ca/your-business/tech/new-ai-agent-keeps-brokers-in-the-insurance-sales-process/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Canadian insurtech MyChoice Financial is rolling out Reach, an omnichannel AI agent that guides personal auto, home and life shoppers through quotes over voice, text and form co-browsing before handing every conversation to a licensed broker or booked appointment. In a November case study, MyChoice found 37.6% of leads arrived outside 9-to-5 office hours and quote completion among drivers aged 65 and older rose from 42% to 54.7% with Reach available. CEO Aren Mirzaian said the agent handles repeatable quoting tasks without giving advice or selling policies, keeping brokers in charge of the relationship.</description>
     </item>
     <item>
-      <title>AI Tool: Gemini Notebook (formerly NotebookLM) moves to Gemini 4 and adds a sources-only switch</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Google has upgraded Gemini Notebook chat to its Gemini 4 reasoning models for Google AI subscribers, citing 93% fewer hallucinations, more frequent citations, better handling of notebooks with up to 600 sources, and more reliable calculations from spreadsheets by writing and running its own code. A new toggle, available to all users, turns off web search so answers come only from your uploaded sources. Practical use: a broker can load a client&#x27;s policy wordings, endorsements and loss runs, switch web search off, and ask for a cited summary of exclusions and sublimits before a renewal meeting.</description>
+      <title>AI Tool: Claude for Word now lists its tracked redlines in one place</title>
+      <link>https://claude.com/changelog/claude-for-word-redlining</link>
+      <guid isPermaLink="false">https://claude.com/changelog/claude-for-word-redlining</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Anthropic updated its Claude for Word add-in (available on Pro, Max, Team and Enterprise plans) so you can ask Claude to work through a counterparty&#x27;s markup in tracked-changes mode and see every suggested edit listed in one place to accept or reject individually. Practical use: a broker or underwriter reviewing a manuscript endorsement, carrier wording revision or broker agreement in Word can have Claude flag and redline counterparty changes, then accept or reject each tracked edit from a single review panel before sending the document back.</description>
     </item>
     <item>
-      <title>AI Tool: Perplexity Teammates go multiplayer, so colleagues and AI agents share one Project</title>
-      <link>https://www.perplexity.ai/hub/blog/multiplayer-teammates</link>
-      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/multiplayer-teammates</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Perplexity has made its Teammates agents multiplayer: colleagues and several Teammates can now work in one shared Project, using the same files and editing the same deliverables, with approval requests going only to the Project owner. It is live on the web for Max subscribers and for Enterprise organisations whose admins enable Teammates. Practical use: an underwriting team can put a submission file in a shared Project, have one Teammate pull together the account&#x27;s public information while another drafts the referral note, and let the underwriter add requirements and sign off.</description>
+      <title>AI Tool: OpenAI launches Skydive, a real-time desktop computer-use interface in ChatGPT</title>
+      <link>https://openai.com/index/meet-skydive/</link>
+      <guid isPermaLink="false">https://openai.com/index/meet-skydive/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>OpenAI introduced Skydive in the ChatGPT desktop app (rolling out on macOS on Dec 14 and Windows on Dec 18 for Pro and Business Premium users), a voice-and-text interface that sees your screen and clicks, types and navigates desktop apps over 10x faster than ChatGPT&#x27;s earlier computer-use tools while letting you watch, steer or stop it at any time. Practical use: a broker or claims adjuster can talk Skydive through pulling quote figures or loss-run details across spreadsheets and desktop apps, watching every step on screen and stepping in before anything is saved or sent.</description>
     </item>
   </channel>
 </rss>

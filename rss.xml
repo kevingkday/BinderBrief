@@ -5,76 +5,76 @@
     <link>https://binderbrief.com</link>
     <description>Latest stories from BinderBrief</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:00:48 GMT</lastBuildDate>
     <item>
-      <title>Cyber insurtech Converge raises $25M Series B to scale AI-backed underwriting</title>
-      <link>https://www.insurancejournal.com/news/east/2026/12/15/895906.htm</link>
-      <guid isPermaLink="false">https://www.insurancejournal.com/news/east/2026/12/15/895906.htm</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>New York-based cyber MGA and risk specialist Converge has closed a $25 million Series B round with participation from QBE Ventures and Forgepoint Capital. Founded in 2021 and working with more than 2,600 wholesale brokers and partners, Converge reported 91% gross-written premium growth over the past year alongside a 48% headcount increase. CEO Tom Kang said the new capital will fund self-service broker tools, automated compliance workflows and broader US expansion while keeping human underwriters overseeing its AI-assisted risk selection.</description>
+      <title>Lemonade brings car insurance quotes and policy servicing to ChatGPT</title>
+      <link>https://coverager.com/lemonade-brings-car-insurance-quotes-and-policy-servicing-to-chatgpt/</link>
+      <guid isPermaLink="false">https://coverager.com/lemonade-brings-car-insurance-quotes-and-policy-servicing-to-chatgpt/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Lemonade has launched a ChatGPT app that lets users get car insurance quotes, manage existing policies and check the status of claims. Shoppers can build a car insurance quote directly within ChatGPT before being redirected to Lemonade&#x27;s website to review and purchase coverage. Existing customers who link their Lemonade accounts can ask questions about coverage, deductibles, payments and claims, and can make policy changes such as adding a driver or vehicle and review the associated price changes before confirming.</description>
     </item>
     <item>
-      <title>Montreal insurtech PolicyBook raises $3.5M seed round to connect distributors and carriers</title>
-      <link>https://www.newswire.ca/news-releases/policybook-announces-3-5m-seed-round-872675827.html</link>
-      <guid isPermaLink="false">https://www.newswire.ca/news-releases/policybook-announces-3-5m-seed-round-872675827.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Montreal-based PolicyBook has raised a $3.5 million seed round led by Diagram, with participation from IGM Financial and Nicola Wealth, to build a SaaS connectivity layer between insurance distributors, wealth advisors and carriers. The company was co-founded by CEO Leen Meyer—who previously co-founded EasyInsure and served as Chief Sales Officer and Principal Broker at HUB HCC—and CTO Pierre-Luc Paquin, formerly Principal Technical Lead at Equisoft. Diagram General Partner Gaurav Kapoor said the platform aims to modernize the infrastructure linking wealth advisors and insurance providers.</description>
+      <title>Admiral partners with Tesla on UK embedded car insurance</title>
+      <link>https://www.insurtechinsights.com/news/admiral-partners-with-tesla-on-uk-embedded-car-insurance/7934/</link>
+      <guid isPermaLink="false">https://www.insurtechinsights.com/news/admiral-partners-with-tesla-on-uk-embedded-car-insurance/7934/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Admiral has partnered with Tesla through Admiral Pioneer, its venture-building business, to launch an embedded car insurance proposition in the UK, letting new Tesla customers quote for and buy Admiral car insurance directly within the Tesla app during vehicle delivery. Tesla UK announced the launch on December 22, and the partnership builds on an existing referral relationship between Admiral&#x27;s UK Motor business and Tesla. Alongside the in-app route, Admiral offers comprehensive UK electric vehicle cover designed for Tesla drivers, including battery, charging cable and wallbox cover.</description>
     </item>
     <item>
-      <title>Five Sigma launches Clive Blueprint for conversational AI configuration of claims operations</title>
-      <link>https://fivesigma.ai/press/five-sigma-launches-clive-blueprint-enabling-conversational-ai-configuration-of-claims-operations/</link>
-      <guid isPermaLink="false">https://fivesigma.ai/press/five-sigma-launches-clive-blueprint-enabling-conversational-ai-configuration-of-claims-operations/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>AI claims platform Five Sigma has launched Clive Blueprint, a workspace that lets claims operations teams query their system setup and propose workflow or business-rule changes in plain language rather than waiting on IT or implementation partners. Every proposed change is presented for human review and approval before going live, connecting configuration to Five Sigma&#x27;s Clive Cockpit execution workspace and Clive Observatory analytics layer. CEO Oded Barak and CPO Gil Nechushtai said Clive can be deployed alongside existing claims systems or as a standalone AI-native platform.</description>
+      <title>Tuio adopts Poppy so customers can buy insurance through personal AI assistants</title>
+      <link>https://www.insurtechinsights.com/news/tuio-adopts-poppy-to-sell-insurance-through-personal-ai-assistants/7943/</link>
+      <guid isPermaLink="false">https://www.insurtechinsights.com/news/tuio-adopts-poppy-to-sell-insurance-through-personal-ai-assistants/7943/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tuio, a Spanish digital insurance group backed by Mapfre, has adopted the Personal Agent Protocol, known as Poppy, an open standard driven by Meta and Sierra, so customers can research, quote for and buy insurance through personal AI assistants such as Meta&#x27;s Muse and Sierra&#x27;s Instinct, including over WhatsApp. Under Poppy, the assistant communicates directly with Leia, Tuio&#x27;s proprietary AI system, to retrieve indicative prices and details on policy conditions, coverage limits, exclusions and waiting periods, while handing control back to the customer for sharing data, signing and paying. Co-founder and co-CEO Juan García said the protocol lets an assistant go straight to the source so its answers match the terms of the policy.</description>
     </item>
     <item>
-      <title>V7 partners with Swiss Re Risk Data Solutions to embed CatNet hazard data into V7 Go</title>
-      <link>https://www.v7labs.com/news/v7-swiss-re-catnet-partnership</link>
-      <guid isPermaLink="false">https://www.v7labs.com/news/v7-swiss-re-catnet-partnership</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>London-based AI agent platform V7 has partnered with Swiss Re Risk Data Solutions to integrate the CatNet API directly into V7 Go&#x27;s property submission workflow. Incoming broker emails, slips, loss runs and large schedules of values are extracted, geocoded and scored automatically against Swiss Re&#x27;s flood, windstorm, earthquake and wildfire hazard data before an underwriter opens the file. Formalised after a 12-week proof of concept at a Lloyd&#x27;s specialty group, the partnership sets up joint go-to-market work across carriers, syndicates and MGAs in 2027.</description>
+      <title>Humania Insurance expands Curant.ai from disability to life insurance claims</title>
+      <link>https://www.financialcontent.com/article/bizwire-2026-12-22-humania-insurance-expands-curantai-deployment-to-life-insurance-after-successful-disability-rollout</link>
+      <guid isPermaLink="false">https://www.financialcontent.com/article/bizwire-2026-12-22-humania-insurance-expands-curantai-deployment-to-life-insurance-after-successful-disability-rollout</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Curant.ai has announced that Humania Insurance, a Canadian mutual insurer, has expanded its use of the Curant.ai platform from disability claims to life insurance and adopted Version 2, moving from a design partnership to a commercial agreement. After four months of live use on disability claims, early analysis found 99.5% accuracy on high-confidence data and more than 10 times the facts captured compared with the system of record, along with next-best-action and payment recommendations and full auditability of AI recommendations and human overrides. Humania SVP Luc Thibault said the insurer&#x27;s people stay accountable and in control of every major claim decision.</description>
     </item>
     <item>
-      <title>Lockton adds flood-forecasting insurtech Previsico to its Asset Connect ecosystem</title>
-      <link>https://www.reinsurancene.ws/lockton-expands-asset-connect-ecosystem-with-flood-insurtech-previsico/</link>
-      <guid isPermaLink="false">https://www.reinsurancene.ws/lockton-expands-asset-connect-ecosystem-with-flood-insurtech-previsico/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Independent broker Lockton has brought real-time flood forecasting specialist Previsico into its Asset Connect Ecosystem, marking the platform&#x27;s first dedicated flood risk technology partner. Previsico combines live hydrodynamic modelling that pinpoints property-level surface water flood risk up to 48 hours ahead with on-site IoT water depth and flow sensors. Lockton said pairing predictive alerts with on-site mitigation data helps commercial property clients prevent losses and gives underwriters stronger, evidence-based risk presentations.</description>
+      <title>Ohio Mutual expands Convr underwriting workbench across commercial lines</title>
+      <link>https://iireporter.com/ohio-mutual-expands-use-of-convr-underwriting-workbench/</link>
+      <guid isPermaLink="false">https://iireporter.com/ohio-mutual-expands-use-of-convr-underwriting-workbench/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ohio Mutual Insurance Group has expanded its agreement with Convr to extend the vendor&#x27;s AI Underwriting Workbench and risk context platform across its commercial lines underwriting operations. The next phase adds submission summaries checked against Ohio Mutual&#x27;s underwriting guidelines, submission scoring to help underwriters prioritize accounts by risk appetite, intake for more document types such as loss runs and schedules, and integration with the insurer&#x27;s in-house rating and policy administration systems through Convr Connect. VP of Commercial Lines Underwriting Gary Johnson said Ohio Mutual sees continued opportunity to use the technology to support its underwriters.</description>
     </item>
     <item>
-      <title>Acclaim raises $7.4M seed round to unify cross-border insurance payments</title>
-      <link>https://thefintechtimes.com/insurance/acclaim-raises-74m-seed-modernise-insurance-payment-infrastructure</link>
-      <guid isPermaLink="false">https://thefintechtimes.com/insurance/acclaim-raises-74m-seed-modernise-insurance-payment-infrastructure</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Austin-based insurtech Acclaim has closed a $7.4 million seed round led by 645 Ventures, with Anthemis, Active Capital and Veridical Ventures participating, to consolidate claims payouts, premium collections, agent commissions and reconciliation on one platform. Co-founded by Jared King and Matt Teumer, the company already supports 21 programmes for Tier 1 carriers across North America and Europe and has delivered payouts across 113 countries in 57 currencies. Named customer BMI Companies uses Acclaim to replace SWIFT-based claims payments in more than 35 countries.</description>
+      <title>Mutual of Enumclaw selects ZestyAI&#x27;s ZORRO Discover for market intelligence</title>
+      <link>https://iireporter.com/mutual-of-enumclaw-selects-zestyai-for-market-intelligence/</link>
+      <guid isPermaLink="false">https://iireporter.com/mutual-of-enumclaw-selects-zestyai-for-market-intelligence/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Mutual of Enumclaw, a Washington mutual insurer, has selected ZestyAI&#x27;s ZORRO Discover platform for market intelligence and regulatory compliance research as it invests in its farm, homeowners and auto products. Its product management team will use the platform to analyze rate and form filings across states and time periods, identify pricing trends and compare competitors&#x27; coverage offerings. ZestyAI says ZORRO Discover uses agentic AI to analyze more than 2 million property and casualty rate and form filings through a natural-language interface, with answers citing the original source documents.</description>
     </item>
     <item>
-      <title>California MGA Baseline Risk Partners goes live with Pibit for workers&#x27; comp submission intake</title>
-      <link>https://pibit.ai/announcements/baseline-risk-partners-live-pibit-workers-comp</link>
-      <guid isPermaLink="false">https://pibit.ai/announcements/baseline-risk-partners-live-pibit-workers-comp</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description>San Diego specialty MGA Baseline Risk Partners has gone live with Bay Area AI vendor Pibit to automate document extraction and pre-underwriting summaries for incoming workers&#x27; compensation submissions. Pibit pulls loss runs, ACORD applications, experience modification worksheets and supplemental forms, pairs them with public business research, and validates each field before handing a single summary to Baseline&#x27;s underwriters. VP of Operations Katie Cudlip and VP of Analytics and Actuarial Josh Gloyd cited faster turnaround times and higher accuracy while keeping all appetite and pricing decisions with human underwriters.</description>
+      <title>GTCR to acquire majority stake in insurance software provider Applied Systems</title>
+      <link>https://coverager.com/gtcr-to-acquire-majority-stake-in-applied-systems/</link>
+      <guid isPermaLink="false">https://coverager.com/gtcr-to-acquire-majority-stake-in-applied-systems/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Private equity firm GTCR has entered into a definitive agreement to acquire a majority stake in insurance software provider Applied Systems from Hellman &amp; Friedman, which will retain a minority stake alongside JMI Equity, Alphabet&#x27;s CapitalG and funds managed by Stone Point Capital; financial terms were not disclosed. Applied, the company behind the Applied Epic and EZLynx agency management systems, has quadrupled its revenue since 2014 and expanded its AI capabilities through acquisitions including Planck, Cytora and Tailwind. GTCR plans to support further investment in AI for tasks such as data entry, policy checking and financial statement reconciliation, and CEO Graham Blackwell will remain with the existing management team ahead of an expected close in the first quarter of 2027.</description>
     </item>
     <item>
-      <title>MyChoice Financial rolls out Reach, an omnichannel AI quoting agent that hands off to Canadian brokers</title>
-      <link>https://canadianunderwriter.ca/your-business/tech/new-ai-agent-keeps-brokers-in-the-insurance-sales-process/</link>
-      <guid isPermaLink="false">https://canadianunderwriter.ca/your-business/tech/new-ai-agent-keeps-brokers-in-the-insurance-sales-process/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Canadian insurtech MyChoice Financial is rolling out Reach, an omnichannel AI agent that guides personal auto, home and life shoppers through quotes over voice, text and form co-browsing before handing every conversation to a licensed broker or booked appointment. In a November case study, MyChoice found 37.6% of leads arrived outside 9-to-5 office hours and quote completion among drivers aged 65 and older rose from 42% to 54.7% with Reach available. CEO Aren Mirzaian said the agent handles repeatable quoting tasks without giving advice or selling policies, keeping brokers in charge of the relationship.</description>
+      <title>Forsured launches AI platform for construction subcontractor insurance compliance</title>
+      <link>https://beinsure.com/news/insurtech-forsured-launches-ai-powered-construction-insurance/</link>
+      <guid isPermaLink="false">https://beinsure.com/news/insurtech-forsured-launches-ai-powered-construction-insurance/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Boston-based insurtech Forsured has launched its AI-powered insurance compliance platform nationwide, helping general contractors verify that subcontractor insurance meets project requirements. The platform uses AI-assisted document analysis to review ACORD 25 certificates and supporting endorsements for items such as additional insured provisions, umbrella limits and waivers of subrogation, flags gaps and upcoming expirations, and routes deficiencies to the subcontractor&#x27;s broker to correct. Forsured integrates with Procore, charges general contractors an annual subscription while subcontractors and brokers use it free, and has relationships with more than 20 RiskProNet brokerages that promote it to construction clients.</description>
     </item>
     <item>
-      <title>AI Tool: Claude for Word now lists its tracked redlines in one place</title>
-      <link>https://claude.com/changelog/claude-for-word-redlining</link>
-      <guid isPermaLink="false">https://claude.com/changelog/claude-for-word-redlining</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Anthropic updated its Claude for Word add-in (available on Pro, Max, Team and Enterprise plans) so you can ask Claude to work through a counterparty&#x27;s markup in tracked-changes mode and see every suggested edit listed in one place to accept or reject individually. Practical use: a broker or underwriter reviewing a manuscript endorsement, carrier wording revision or broker agreement in Word can have Claude flag and redline counterparty changes, then accept or reject each tracked edit from a single review panel before sending the document back.</description>
+      <title>AI Tool: Perplexity Computer files can now be edited in Google Workspace and Microsoft Office</title>
+      <link>https://gistofai.com/news/perplexity-computer-edit-google-docs-office/</link>
+      <guid isPermaLink="false">https://gistofai.com/news/perplexity-computer-edit-google-docs-office/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Perplexity&#x27;s December 22 update lets you open a document, spreadsheet or presentation created by its Computer agent in Google Docs, Sheets and Slides or in Word, Excel and PowerPoint, make your own changes, and use Finish editing to send the file back to Computer as a new version, with every round of edits kept in the version history; Markdown files and research reports can also open in Google Docs or Notion. Practical use: a broker can have Computer draft a renewal proposal or quote comparison spreadsheet, open it in Word or Excel to correct figures and wording by hand, and send it back so any further AI revisions start from the corrected version.</description>
     </item>
     <item>
-      <title>AI Tool: OpenAI launches Skydive, a real-time desktop computer-use interface in ChatGPT</title>
-      <link>https://openai.com/index/meet-skydive/</link>
-      <guid isPermaLink="false">https://openai.com/index/meet-skydive/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI introduced Skydive in the ChatGPT desktop app (rolling out on macOS on Dec 14 and Windows on Dec 18 for Pro and Business Premium users), a voice-and-text interface that sees your screen and clicks, types and navigates desktop apps over 10x faster than ChatGPT&#x27;s earlier computer-use tools while letting you watch, steer or stop it at any time. Practical use: a broker or claims adjuster can talk Skydive through pulling quote figures or loss-run details across spreadsheets and desktop apps, watching every step on screen and stepping in before anything is saved or sent.</description>
+      <title>AI Tool: Microsoft Copilot adds Anthropic&#x27;s Claude Opus 5.6 and Sonnet 5.6 in Word, Excel and PowerPoint</title>
+      <link>https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239</link>
+      <guid isPermaLink="false">https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Microsoft began rolling out Anthropic&#x27;s new Claude Opus 5.6 and Claude Sonnet 5.6 models, released December 21, to eligible Copilot users in Copilot Cowork, Copilot Studio, Copilot Chat, Word, Excel and PowerPoint, with Work IQ connecting the models to an organization&#x27;s files, meetings, chats and business data; availability varies by region and organization, and IT admins control which models are available. Practical use: an underwriter or claims adjuster working in Word can pick one of the new Claude models to summarize a long policy wording or claim file, or use it in Excel to compare figures across quote or loss-run spreadsheets, without leaving Microsoft 365.</description>
     </item>
   </channel>
 </rss>

@@ -5,69 +5,76 @@
     <link>https://binderbrief.com/cyber-risk</link>
     <description>Latest cyber insurance stories from BinderBrief Cyber Risk</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:54:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:00:40 GMT</lastBuildDate>
     <item>
-      <title>Marsh sees 141 US cyber claims in one week as AI-driven attacks strain response capacity</title>
-      <link>https://www.insurancebusinessmag.com/us/news/cyber/141-claims-in-one-week-ai-cyberattacks-push-us-insurance-market-to-breaking-point-601667.aspx</link>
-      <guid isPermaLink="false">https://www.insurancebusinessmag.com/us/news/cyber/141-claims-in-one-week-ai-cyberattacks-push-us-insurance-market-to-breaking-point-601667.aspx</guid>
+      <title>Aon: cyber reinsurance demand rose at January 1 while capacity stayed stable</title>
+      <link>https://www.reinsurancene.ws/cyber-reinsurance-demand-increases-as-ai-risks-continue-to-evolve-aon/</link>
+      <guid isPermaLink="false">https://www.reinsurancene.ws/cyber-reinsurance-demand-increases-as-ai-risks-continue-to-evolve-aon/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Aon reported a low double-digit percentage increase in total cyber reinsurance limits purchased at the January 2027 renewal, reversing the recent trend toward higher retentions. Capacity remained stable, and Aon said excess of loss rates fell by an average of 10% to 20%, though the pace of reductions slowed. Renewals also saw closer scrutiny of critical infrastructure failure and cyber war exclusions and more demand for explicit AI coverage provisions. Aon Reinsurance&#x27;s head of cyber, Rob O&#x27;Connell, expects reinsurers to be more selective about where they deploy capital.</description>
+    </item>
+    <item>
+      <title>New cyber policies for Belgian SMEs cost about 30% more after December attacks</title>
+      <link>https://itdaily.com/news/business/cyber-insurance-more-expensive-belgian-smes/</link>
+      <guid isPermaLink="false">https://itdaily.com/news/business/cyber-insurance-more-expensive-belgian-smes/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Insurers are charging Belgian small and midsize businesses around 30% more for new cyber policies than three weeks earlier, according to reporting cited by ITdaily involving broker Vanbreda Risk &amp; Benefits and BDB Europe. Insurance trade association Assuralia said reported cyber incidents have almost quadrupled. Vanbreda cyber expert Tom Van Britsom said insurers are more reluctant to offer two-year contracts and prefer to reassess risks annually.</description>
+    </item>
+    <item>
+      <title>New York DFS urges regulated firms, including insurers, to speed up migration from vulnerable cryptography</title>
+      <link>https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261231-Accelerated-Migration-of-Specific-Cryptographic-Algorithms-to-Post-Quantum-Cryptography</link>
+      <guid isPermaLink="false">https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261231-Accelerated-Migration-of-Specific-Cryptographic-Algorithms-to-Post-Quantum-Cryptography</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>New York&#x27;s Department of Financial Services issued a cybersecurity alert to all of its regulated entities, which include insurers, after five federal agencies identified cryptographic algorithms that may be vulnerable to recent advances in AI. These include the Digital Signature Algorithm and commonly used elliptic-curve cryptography such as P-256 and Ed25519. DFS asked firms to inventory these algorithms, including those used by third-party service providers, prioritize mitigation, revisit post-quantum migration plans, and escalate material risks to senior management and governing bodies.</description>
+    </item>
+    <item>
+      <title>RS Group cyber incident could cost up to £100m in revenue before any cyber insurance recovery</title>
+      <link>https://secnews.co.uk/2026/12/rs-group-cyber-incident-100m-revenue-warning/</link>
+      <guid isPermaLink="false">https://secnews.co.uk/2026/12/rs-group-cyber-incident-100m-revenue-warning/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>UK industrial distributor RS Group said a now-contained cyber incident across its operations in Europe, the Middle East and Africa, and Asia Pacific could cost it up to £100 million in revenue. Its updated profit outlook excludes any insurance recovery, and the company said it holds cyber insurance that includes business interruption cover. RS has not estimated how much that cover may pay.</description>
+    </item>
+    <item>
+      <title>Chubb hires Zachary Korman to lead global cyber insurance and AI liability underwriting</title>
+      <link>https://www.reinsurancene.ws/chubb-appoints-zachary-korman-as-vp-chairman-of-global-cyber-insurance-and-underwriting-officer-for-ai-liability/</link>
+      <guid isPermaLink="false">https://www.reinsurancene.ws/chubb-appoints-zachary-korman-as-vp-chairman-of-global-cyber-insurance-and-underwriting-officer-for-ai-liability/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Chubb appointed Zachary Korman as vice president, chairman of global cyber insurance and underwriting officer for AI liability, effective January 4, 2027. Korman co-founded and led Embroidery, an AI oversight startup. Based in New York, he will report to Chief Risk Officer Fran O&#x27;Brien on AI liability underwriting and to CEO Evan Greenberg and President and COO John Keogh on cyber insurance.</description>
+    </item>
+    <item>
+      <title>Marsh says about 65% of reinsurance clients explored additional cyber protection at January 1</title>
+      <link>https://www.guycarp.com/company/news-and-events/news/press-releases/Record-alternative-capital-increased-cyber-purchasing-and-declining-property-rates-characterize-January-1-reinsurance-renewals.html</link>
+      <guid isPermaLink="false">https://www.guycarp.com/company/news-and-events/news/press-releases/Record-alternative-capital-increased-cyber-purchasing-and-declining-property-rates-characterize-January-1-reinsurance-renewals.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Marsh reported that rising cyber claims frequency throughout 2026 and uncertainty about AI drove greater demand for cyber reinsurance. Around 65% of its reinsurance clients explored additional cyber reinsurance at the January 1 renewal, bringing demand and supply into better balance after years of oversupply. Marsh Re CEO Dean Klisura said capacity is tightening as reinsurers respond to a prolonged soft market and more AI-enabled attacks, in contrast to a property market where median catastrophe rates fell about 15%.</description>
+    </item>
+    <item>
+      <title>AI agents raise coverage questions for cyber policies as standalone AI insurance grows</title>
+      <link>https://www.pymnts.com/insurance/2026/businesses-reckon-with-big-tickets-for-cyber-insurance-in-2027/</link>
+      <guid isPermaLink="false">https://www.pymnts.com/insurance/2026/businesses-reckon-with-big-tickets-for-cyber-insurance-in-2027/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>PYMNTS reports that insurers are reassessing coverage as businesses let AI agents make payments and purchases, because an agent with legitimate access can cause losses without a conventional attacker. S&amp;P Global Ratings has flagged such autonomous AI losses as an area of coverage uncertainty. Munich Re, Corgi, Armilla, Mayflower Specialty and Embroker are among those selling standalone AI liability policies, with limits ranging from $2 million to $50 million, while some large carriers have excluded AI-related damages from general liability policies.</description>
+    </item>
+    <item>
+      <title>Boston Globe: Marsh expects stricter cyber underwriting in 2027 after record claims</title>
+      <link>https://www.bostonglobe.com/2026/12/27/business/cybersecurity-attacks-insurance-claims/</link>
+      <guid isPermaLink="false">https://www.bostonglobe.com/2026/12/27/business/cybersecurity-attacks-insurance-claims/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Boston Globe reports that businesses are filing cyber insurance claims in record numbers amid a wave of AI-powered attacks. Meredith Schnur, who oversees Marsh&#x27;s cyber practice in the US and Canada, expects insurers to tighten underwriting scrutiny going into 2027. She noted that the third quarter of 2026 was the first in 13 consecutive quarters in which premiums remained stable rather than falling; health care, media and technology companies were among the hardest hit.</description>
+    </item>
+    <item>
+      <title>AI Tool: Legora adds advanced Word formatting, PDF redaction and version history</title>
+      <link>https://legora.com/blog/less-formatting-more-lawyering-with-legora</link>
+      <guid isPermaLink="false">https://legora.com/blog/less-formatting-more-lawyering-with-legora</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Marsh received 141 US cyber insurance claims in a single week in December—more than 10 times its May average of 13—while Aon logged 630 US cyber claims in Q3 2026, up 50% year over year. Marsh US &amp; Canada cyber leader Meredith Schnur warned that breach lawyers and forensics firms are running out of bandwidth, CFC's James Burns flagged rising systemic-style single-vendor events, and Marsh Re's Erica Davis noted reinsurers are reacting decisively ahead of January 1 renewals after rates fell 32% a year earlier.</description>
+      <description>Legora upgraded its document tools so its agent can apply templates and house styles to complex Word documents, while users can edit drafts, accept or reject tracked changes, and restore earlier versions within Legora. It can also fill in PDF forms from supporting documents, annotate PDFs, redact sensitive information and assemble PDF bundles. Practical use: cyber claims professionals can redact personal information from forensic reports, assemble a claim file bundle, and compare successive versions of a coverage or reservation-of-rights letter.</description>
     </item>
     <item>
-      <title>AXA XL's cyber claims head says extortion and privacy class actions have outpaced pricing</title>
-      <link>https://www.insurancebusinessmag.com/us/news/claims/cyber-claims-shift-to-extortion-and-privacy-suits-as-pricing-lags-601829.aspx</link>
-      <guid isPermaLink="false">https://www.insurancebusinessmag.com/us/news/claims/cyber-claims-shift-to-extortion-and-privacy-suits-as-pricing-lags-601829.aspx</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Danielle Roth, head of cyber claims for the Americas at AXA XL, told Insurance Business that cyber claims have shifted from large payment-card breaches to data-exfiltration extortion and statutory-damages privacy lawsuits while competitive market pricing lags rising risk. Even small breaches affecting a few hundred or a few thousand people now routinely draw class actions, and paying a ransom no longer eliminates notification or regulatory exposure.</description>
-    </item>
-    <item>
-      <title>Cyber reinsurers hold or trim capacity at January 1 as cedants seek broader protection</title>
-      <link>https://secnews.co.uk/2026/12/cyber-reinsurers-hold-capacity-1-january-2027-renewal/</link>
-      <guid isPermaLink="false">https://secnews.co.uk/2026/12/cyber-reinsurers-hold-capacity-1-january-2027-renewal/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Ten days before the January 1, 2027 reinsurance renewal, primary cyber insurers are seeking broader treaty protection while many reinsurers plan to hold or reduce total cyber capacity, breaking the broader soft-market trend. For UK and international buyers, tighter treaty terms and capacity discipline at the reinsurance level signal potential upward pressure on primary cyber rates and underwriting scrutiny heading into 2027.</description>
-    </item>
-    <item>
-      <title>Resilience warns ransomware gangs are skipping encryption—and leaking data even after payment</title>
-      <link>https://www.insurancebusinessmag.com/ca/news/cyber/ransomware-gangs-are-skipping-encryption-and-paying-may-not-buy-silence-resilience-exec-says-601682.aspx</link>
-      <guid isPermaLink="false">https://www.insurancebusinessmag.com/ca/news/cyber/ransomware-gangs-are-skipping-encryption-and-paying-may-not-buy-silence-resilience-exec-says-601682.aspx</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Miki Ho, head of underwriting for Canada at cyber insurer Resilience, said threat actors are shifting to encryptionless extortion—stealing data and threatening dark-web publication or client notification rather than locking systems. Resilience's Risk Operations Center has seen gangs take Bitcoin payments and still leak stolen data, complicating ransom decisions when regulatory notification is already triggered; more than 80% of Resilience's claims still start with social engineering.</description>
-    </item>
-    <item>
-      <title>APCIA launches operational resilience center to tackle insurers' own cyber and vendor risks</title>
-      <link>https://www.insurancebusinessmag.com/us/news/cyber/apcia-creates-cyber-center-to-close-insurance-industry-gap-601697.aspx</link>
-      <guid isPermaLink="false">https://www.insurancebusinessmag.com/us/news/cyber/apcia-creates-cyber-center-to-close-insurance-industry-gap-601697.aspx</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>The American Property Casualty Insurance Association (APCIA) launched the Insurance Operational Resilience Center (IORC) to address carriers' own cybersecurity exposure, shared third-party vendor concentration, and resilience gaps at smaller regional and specialty insurers. APCIA president and CEO David A. Sampson said dedicated industry collaboration is needed as third-party supply-chain breaches jumped 60% and now account for 48% of analyzed incidents in Verizon's 2026 DBIR.</description>
-    </item>
-    <item>
-      <title>Erie Insurance discloses data breach and takes online services and mobile app offline</title>
-      <link>https://www.insurancejournal.com/news/national/2026/12/22/896770.htm</link>
-      <guid isPermaLink="false">https://www.insurancejournal.com/news/national/2026/12/22/896770.htm</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Erie Indemnity Co. disclosed in a December 21 SEC filing that an unauthorized third party accessed and removed data from its computer network that may include confidential policy and claims information. The insurer took online customer services and its mobile app offline while engaging forensic experts and law enforcement, adding to a wave of recent cyberattacks hitting US carriers including Allstate and Florida's Olympus Insurance.</description>
-    </item>
-    <item>
-      <title>Crawford says standalone cyber cover is losing ground as digital and physical risks converge</title>
-      <link>https://www.insurancebusinessmag.com/ca/news/breaking-news/crawford-flags-claims-as-the-profit-driver-as-rates-soften-601803.aspx</link>
-      <guid isPermaLink="false">https://www.insurancebusinessmag.com/ca/news/breaking-news/crawford-flags-claims-as-the-profit-driver-as-rates-soften-601803.aspx</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>In its 2027 outlook, Crawford &amp; Company warned that as Canadian commercial rates continue softening, claims execution will drive profitability and policy boundaries between cyber, property, marine, and liability are blurring. David Stirling, head of cyber &amp; technology at Crawford, noted that only 22% of Canadian SMEs carried cyber cover in 2025 (and 12% standalone), leaving coverage gaps as cyber incidents increasingly cause physical disruption and require multi-discipline claims handling.</description>
-    </item>
-    <item>
-      <title>AI Tool: Claude Enterprise Compliance API adds Microsoft Purview sensitivity labels in beta</title>
-      <link>https://claude.com/changelog/compliance-api-sensitivity-labels-beta</link>
-      <guid isPermaLink="false">https://claude.com/changelog/compliance-api-sensitivity-labels-beta</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Anthropic updated Claude Enterprise's Compliance API in beta so eligible organizations can surface Microsoft Purview sensitivity labels on Word, Excel, PowerPoint, and PDF files uploaded to chats or projects, reading labels directly from the files with no Purview configuration required. Practical use: cyber underwriting and claims teams reviewing confidential forensic reports, breach notices, or client security questionnaires in Claude Enterprise can automatically audit which Confidential-labeled files enter AI workflows for compliance and regulatory oversight.</description>
-    </item>
-    <item>
-      <title>AI Tool: OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra, company screeners, and private-company data</title>
-      <link>https://openai.com/index/chatgpt-financial-services-updates/</link>
-      <guid isPermaLink="false">https://openai.com/index/chatgpt-financial-services-updates/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI upgraded ChatGPT for Financial Services with GPT-6.3 Astra, improved financial document search, Company Screeners, LSEG consensus estimates, and private-company data from Grata Intelligence. Practical use: cyber brokers and excess-layer underwriters can screen prospective mid-market and private-company accounts, pull revenue and subsidiary context from filings and Grata data, and benchmark business-interruption and aggregate cyber limits before quoting.</description>
+      <title>AI Tool: Gemini in Chrome skills can now use attached reference files and apply automatically</title>
+      <link>https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Google began rolling out three updates to skills in Gemini in Chrome on desktop: users can attach reference files such as style guides or checklists, build a skill by chatting with Gemini, and let saved skills apply automatically when relevant to the page being viewed. Users can turn automatic use on or off for each skill. Practical use: cyber brokers or underwriters can attach their own security-control checklist to a skill and use it while reviewing a prospective client&#x27;s public security pages before a renewal or submission.</description>
     </item>
   </channel>
 </rss>
